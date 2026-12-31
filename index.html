@@ -14,7 +14,7 @@
   body{
     font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
     background:
-      radial-gradient(600px 300px at 50% -60px, rgba(34,197,94,.22), transparent 70%),
+      radial-gradient(600px 300px at 50% -60px, rgba(255,255,255,.10), transparent 70%),
       var(--bg);
     color:var(--ink);min-height:100vh;display:flex;justify-content:center;
     padding:44px 18px 56px;
@@ -23,12 +23,12 @@
   header{text-align:center;margin-bottom:26px}
   .avatar{
     width:104px;height:104px;border-radius:50%;object-fit:cover;
-    border:2px solid var(--green);
-    box-shadow:0 0 0 5px rgba(34,197,94,.15), 0 10px 34px rgba(0,0,0,.6);
+    border:2px solid #c9ccd1;
+    box-shadow:0 0 0 5px rgba(255,255,255,.06), 0 10px 34px rgba(0,0,0,.6);
     margin:0 auto 16px;display:block;
   }
   h1{font-size:23px;font-weight:800;line-height:1.25;letter-spacing:.2px}
-  h1 span{color:var(--green-bright)}
+  h1 span{color:#fff}
   .bio{margin-top:12px;font-size:15px;line-height:1.55;color:var(--muted)}
   .bio strong{color:var(--ink)}
   .counter{
@@ -71,9 +71,9 @@
   .banner p{font-size:14px;line-height:1.5;color:var(--muted)}
   .banner .go{margin-top:12px;font-size:14px;font-weight:700;display:flex;align-items:center;gap:6px}
   .banner.primary{
-    background:linear-gradient(135deg,#16a34a,#15803d 55%,#166534);
-    border-color:#22c55e;color:#fff;
-    box-shadow:0 16px 38px rgba(22,163,74,.28);
+    background:linear-gradient(180deg,#14181a,#0c0f10);
+    border-color:rgba(34,197,94,.45);color:#fff;
+    box-shadow:0 16px 38px rgba(0,0,0,.5);
   }
   .banner.primary::after{
     content:"";position:absolute;top:0;left:-80%;
@@ -83,10 +83,10 @@
     animation:shine 3.6s ease-in-out infinite;
   }
   @keyframes shine{0%,55%{left:-80%}85%,100%{left:130%}}
-  .banner.primary .tag{background:rgba(255,255,255,.18);color:#fff}
+  .banner.primary .tag{background:var(--green-soft);color:var(--green-bright)}
   .banner.primary h2{color:#fff}
-  .banner.primary p{color:#e2f5e9}
-  .banner.primary .go{color:#fff}
+  .banner.primary p{color:var(--muted)}
+  .banner.primary .go{color:var(--green-bright)}
   .banner.secondary .tag{background:var(--green-soft);color:var(--green-bright)}
   .banner.secondary .go{color:var(--green-bright)}
   footer{text-align:center;margin-top:26px;font-size:12.5px;color:var(--muted);line-height:1.6}
